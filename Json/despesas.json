@@ -1,0 +1,212 @@
+[
+    {
+        "id_despesa": 2000,
+        "descricao": "Agua",
+        "categoria_despesa": "fixa",
+        "valor": 120.74,
+        "data_despesa": "2025-01-08"
+    },
+    {
+        "id_despesa": 2001,
+        "descricao": "Energia",
+        "categoria_despesa": "fixa",
+        "valor": 157.71,
+        "data_despesa": "2025-01-04"
+    },
+    {
+        "id_despesa": 2002,
+        "descricao": "Aluguel",
+        "categoria_despesa": "fixa",
+        "valor": 1005.55,
+        "data_despesa": "2025-01-08"
+    },
+    {
+        "id_despesa": 2003,
+        "descricao": "Internet",
+        "categoria_despesa": "fixa",
+        "valor": 101.64,
+        "data_despesa": "2025-01-14"
+    },
+    {
+        "id_despesa": 2004,
+        "descricao": "Manutencao",
+        "categoria_despesa": "variavel",
+        "valor": 399.36,
+        "data_despesa": "2025-01-10"
+    },
+    {
+        "id_despesa": 2005,
+        "descricao": "Agua",
+        "categoria_despesa": "fixa",
+        "valor": 121.16,
+        "data_despesa": "2025-02-09"
+    },
+    {
+        "id_despesa": 2006,
+        "descricao": "Energia",
+        "categoria_despesa": "fixa",
+        "valor": 165.72,
+        "data_despesa": "2025-02-04"
+    },
+    {
+        "id_despesa": 2007,
+        "descricao": "Aluguel",
+        "categoria_despesa": "fixa",
+        "valor": 1196.14,
+        "data_despesa": "2025-02-20"
+    },
+    {
+        "id_despesa": 2008,
+        "descricao": "Internet",
+        "categoria_despesa": "fixa",
+        "valor": 101.97,
+        "data_despesa": "2025-02-20"
+    },
+    {
+        "id_despesa": 2009,
+        "descricao": "Manutencao",
+        "categoria_despesa": "variavel",
+        "valor": 497.81,
+        "data_despesa": "2025-02-12"
+    },
+    {
+        "id_despesa": 2010,
+        "descricao": "Agua",
+        "categoria_despesa": "fixa",
+        "valor": 137.3,
+        "data_despesa": "2025-03-22"
+    },
+    {
+        "id_despesa": 2011,
+        "descricao": "Energia",
+        "categoria_despesa": "fixa",
+        "valor": 256.89,
+        "data_despesa": "2025-03-07"
+    },
+    {
+        "id_despesa": 2012,
+        "descricao": "Aluguel",
+        "categoria_despesa": "fixa",
+        "valor": 1100.52,
+        "data_despesa": "2025-03-31"
+    },
+    {
+        "id_despesa": 2013,
+        "descricao": "Internet",
+        "categoria_despesa": "fixa",
+        "valor": 105.49,
+        "data_despesa": "2025-03-08"
+    },
+    {
+        "id_despesa": 2014,
+        "descricao": "Manutencao",
+        "categoria_despesa": "variavel",
+        "valor": 439.22,
+        "data_despesa": "2025-03-19"
+    },
+    {
+        "id_despesa": 2015,
+        "descricao": "Agua",
+        "categoria_despesa": "fixa",
+        "valor": 114.12,
+        "data_despesa": "2025-04-23"
+    },
+    {
+        "id_despesa": 2016,
+        "descricao": "Energia",
+        "categoria_despesa": "fixa",
+        "valor": 153.51,
+        "data_despesa": "2025-04-20"
+    },
+    {
+        "id_despesa": 2017,
+        "descricao": "Aluguel",
+        "categoria_despesa": "fixa",
+        "valor": 1150.35,
+        "data_despesa": "2025-04-20"
+    },
+    {
+        "id_despesa": 2018,
+        "descricao": "Internet",
+        "categoria_despesa": "fixa",
+        "valor": 102.56,
+        "data_despesa": "2025-04-11"
+    },
+    {
+        "id_despesa": 2019,
+        "descricao": "Manutencao",
+        "categoria_despesa": "variavel",
+        "valor": 290.85,
+        "data_despesa": "2025-04-25"
+    },
+    {
+        "id_despesa": 2020,
+        "descricao": "Agua",
+        "categoria_despesa": "fixa",
+        "valor": 137.7,
+        "data_despesa": "2025-05-25"
+    },
+    {
+        "id_despesa": 2021,
+        "descricao": "Energia",
+        "categoria_despesa": "fixa",
+        "valor": 182.34,
+        "data_despesa": "2025-05-18"
+    },
+    {
+        "id_despesa": 2022,
+        "descricao": "Aluguel",
+        "categoria_despesa": "fixa",
+        "valor": 1124.67,
+        "data_despesa": "2025-05-02"
+    },
+    {
+        "id_despesa": 2023,
+        "descricao": "Internet",
+        "categoria_despesa": "fixa",
+        "valor": 103.55,
+        "data_despesa": "2025-05-14"
+    },
+    {
+        "id_despesa": 2024,
+        "descricao": "Manutencao",
+        "categoria_despesa": "variavel",
+        "valor": 187.08,
+        "data_despesa": "2025-05-28"
+    },
+    {
+        "id_despesa": 2025,
+        "descricao": "Agua",
+        "categoria_despesa": "fixa",
+        "valor": 104.39,
+        "data_despesa": "2025-06-01"
+    },
+    {
+        "id_despesa": 2026,
+        "descricao": "Energia",
+        "categoria_despesa": "fixa",
+        "valor": 165.41,
+        "data_despesa": "2025-06-23"
+    },
+    {
+        "id_despesa": 2027,
+        "descricao": "Aluguel",
+        "categoria_despesa": "fixa",
+        "valor": 1058.77,
+        "data_despesa": "2025-06-06"
+    },
+    {
+        "id_despesa": 2028,
+        "descricao": "Internet",
+        "categoria_despesa": "fixa",
+        "valor": 106.19,
+        "data_despesa": "2025-06-12"
+    },
+    {
+        "id_despesa": 2029,
+        "descricao": "Manutencao",
+        "categoria_despesa": "variavel",
+        "valor": 388.27,
+        "data_despesa": "2025-06-28"
+    }
+]

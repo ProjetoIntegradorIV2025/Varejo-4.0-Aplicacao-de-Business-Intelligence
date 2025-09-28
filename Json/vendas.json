@@ -1,0 +1,1162 @@
+[
+    {
+        "id_transacao": 1000,
+        "id_produto": "0021",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-12 02:10:34",
+        "valor_total": 537.84,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1001,
+        "id_produto": "0010",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-01-05 01:49:14",
+        "valor_total": 1084.08,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1002,
+        "id_produto": "0021",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-06 11:49:31",
+        "valor_total": 537.84,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1003,
+        "id_produto": "0031",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-02 05:47:31",
+        "valor_total": 848.25,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1004,
+        "id_produto": "0031",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-01-28 11:04:08",
+        "valor_total": 169.65,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1005,
+        "id_produto": "0032",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-24 12:58:25",
+        "valor_total": 877.05,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1006,
+        "id_produto": "0032",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-01-16 21:27:13",
+        "valor_total": 292.35,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1007,
+        "id_produto": "0001",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-10 18:23:55",
+        "valor_total": 1001.04,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1008,
+        "id_produto": "0029",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-14 02:00:29",
+        "valor_total": 1116.4,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1009,
+        "id_produto": "0016",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-22 09:37:18",
+        "valor_total": 579.36,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1010,
+        "id_produto": "0014",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-01-30 00:56:54",
+        "valor_total": 1021.0,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1011,
+        "id_produto": "0027",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-11 04:42:41",
+        "valor_total": 726.51,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1012,
+        "id_produto": "0027",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-09 14:41:36",
+        "valor_total": 1210.85,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1013,
+        "id_produto": "0008",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-12 22:18:11",
+        "valor_total": 1190.37,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1014,
+        "id_produto": "0019",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-01-14 01:31:50",
+        "valor_total": 1623.32,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1015,
+        "id_produto": "0017",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-12 07:50:49",
+        "valor_total": 413.64,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1016,
+        "id_produto": "0028",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-01-03 15:14:18",
+        "valor_total": 110.52,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1017,
+        "id_produto": "0005",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-09 09:29:19",
+        "valor_total": 756.57,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1018,
+        "id_produto": "0037",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-30 16:38:23",
+        "valor_total": 908.36,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1019,
+        "id_produto": "0018",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-29 06:57:48",
+        "valor_total": 944.5,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1020,
+        "id_produto": "0018",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-01-11 06:10:20",
+        "valor_total": 188.9,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1021,
+        "id_produto": "0019",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-14 17:31:09",
+        "valor_total": 811.66,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1022,
+        "id_produto": "0019",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-03 04:49:09",
+        "valor_total": 1217.49,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1023,
+        "id_produto": "0018",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-13 10:54:24",
+        "valor_total": 944.5,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1024,
+        "id_produto": "0024",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-18 07:09:37",
+        "valor_total": 219.94,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1025,
+        "id_produto": "0018",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-03 03:00:21",
+        "valor_total": 944.5,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1026,
+        "id_produto": "0036",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-25 02:08:40",
+        "valor_total": 381.76,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1027,
+        "id_produto": "0016",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-01-13 09:10:12",
+        "valor_total": 1448.4,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1028,
+        "id_produto": "0025",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-01-07 13:51:32",
+        "valor_total": 224.32,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1029,
+        "id_produto": "0038",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-01-29 15:44:26",
+        "valor_total": 429.21,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1030,
+        "id_produto": "0023",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-02-09 09:58:37",
+        "valor_total": 2235.1,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1031,
+        "id_produto": "0032",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-02-15 07:42:34",
+        "valor_total": 584.7,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1032,
+        "id_produto": "0002",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-02-03 17:16:08",
+        "valor_total": 661.2,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1033,
+        "id_produto": "0025",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-02-22 05:01:02",
+        "valor_total": 448.64,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1034,
+        "id_produto": "0034",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-02-02 22:27:50",
+        "valor_total": 263.0,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1035,
+        "id_produto": "0006",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-02-04 02:21:27",
+        "valor_total": 1736.55,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1036,
+        "id_produto": "0015",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-02-07 06:22:09",
+        "valor_total": 981.24,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1037,
+        "id_produto": "0040",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-02-23 03:52:55",
+        "valor_total": 710.58,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1038,
+        "id_produto": "0011",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-02-08 07:54:53",
+        "valor_total": 284.88,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1039,
+        "id_produto": "0030",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-02-12 14:57:04",
+        "valor_total": 686.8,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1040,
+        "id_produto": "0017",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-02-01 13:09:51",
+        "valor_total": 413.64,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1041,
+        "id_produto": "0007",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-02-06 02:43:12",
+        "valor_total": 1637.24,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1042,
+        "id_produto": "0012",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-02-23 05:28:46",
+        "valor_total": 1096.35,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1043,
+        "id_produto": "0030",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-02-07 02:54:42",
+        "valor_total": 858.5,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1044,
+        "id_produto": "0034",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-02-15 02:41:11",
+        "valor_total": 789.0,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1045,
+        "id_produto": "0018",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-03-28 03:26:29",
+        "valor_total": 755.6,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1046,
+        "id_produto": "0010",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-03-08 05:16:18",
+        "valor_total": 271.02,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1047,
+        "id_produto": "0032",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-03-01 09:29:12",
+        "valor_total": 584.7,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1048,
+        "id_produto": "0010",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-03-21 19:20:52",
+        "valor_total": 1084.08,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1049,
+        "id_produto": "0001",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-03-31 15:13:42",
+        "valor_total": 1001.04,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1050,
+        "id_produto": "0008",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-03-19 16:44:09",
+        "valor_total": 1190.37,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1051,
+        "id_produto": "0039",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-03-09 19:57:03",
+        "valor_total": 1881.75,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1052,
+        "id_produto": "0005",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-03-17 23:12:54",
+        "valor_total": 252.19,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1053,
+        "id_produto": "0031",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-03-25 20:02:31",
+        "valor_total": 508.95,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1054,
+        "id_produto": "0010",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-03-08 06:34:41",
+        "valor_total": 1355.1,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1055,
+        "id_produto": "0003",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-03-18 02:55:08",
+        "valor_total": 1631.68,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1056,
+        "id_produto": "0031",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-03-05 12:07:53",
+        "valor_total": 169.65,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1057,
+        "id_produto": "0003",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-03-15 16:40:06",
+        "valor_total": 1223.76,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1058,
+        "id_produto": "0020",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-03-28 03:23:57",
+        "valor_total": 845.18,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1059,
+        "id_produto": "0007",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-03-26 14:54:24",
+        "valor_total": 409.31,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1060,
+        "id_produto": "0002",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-03-23 15:59:45",
+        "valor_total": 440.8,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1061,
+        "id_produto": "0012",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-03-20 12:37:28",
+        "valor_total": 1827.25,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1062,
+        "id_produto": "0038",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-03-16 08:51:15",
+        "valor_total": 572.28,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1063,
+        "id_produto": "0027",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-03-20 05:24:32",
+        "valor_total": 968.68,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1064,
+        "id_produto": "0021",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-03-16 00:06:46",
+        "valor_total": 1344.6,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1065,
+        "id_produto": "0005",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-03-17 09:26:54",
+        "valor_total": 504.38,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1066,
+        "id_produto": "0032",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-03-16 06:21:15",
+        "valor_total": 877.05,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1067,
+        "id_produto": "0009",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-03-21 16:52:40",
+        "valor_total": 283.32,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1068,
+        "id_produto": "0033",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-03-07 00:36:33",
+        "valor_total": 1035.68,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1069,
+        "id_produto": "0026",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-03-06 09:11:58",
+        "valor_total": 653.1,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1070,
+        "id_produto": "0014",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-04-15 06:58:31",
+        "valor_total": 255.25,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1071,
+        "id_produto": "0040",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-04-26 07:36:25",
+        "valor_total": 1776.45,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1072,
+        "id_produto": "0020",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-04-16 10:43:55",
+        "valor_total": 422.59,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1073,
+        "id_produto": "0008",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-04-13 17:06:57",
+        "valor_total": 793.58,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1074,
+        "id_produto": "0031",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-04-27 09:16:25",
+        "valor_total": 508.95,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1075,
+        "id_produto": "0009",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-04-04 10:24:48",
+        "valor_total": 424.98,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1076,
+        "id_produto": "0001",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-04-11 16:11:22",
+        "valor_total": 1001.04,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1077,
+        "id_produto": "0024",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-04-24 22:33:24",
+        "valor_total": 439.88,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1078,
+        "id_produto": "0006",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-04-21 20:31:17",
+        "valor_total": 347.31,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1079,
+        "id_produto": "0020",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-04-14 00:00:35",
+        "valor_total": 845.18,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1080,
+        "id_produto": "0008",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-05-17 05:47:16",
+        "valor_total": 793.58,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1081,
+        "id_produto": "0019",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-07 11:52:30",
+        "valor_total": 2029.15,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1082,
+        "id_produto": "0003",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-16 19:17:28",
+        "valor_total": 2039.6,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1083,
+        "id_produto": "0018",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-29 12:18:20",
+        "valor_total": 944.5,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1084,
+        "id_produto": "0020",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-03 20:17:22",
+        "valor_total": 2112.95,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1085,
+        "id_produto": "0022",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-05-23 20:39:08",
+        "valor_total": 926.79,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1086,
+        "id_produto": "0024",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-05-21 05:31:13",
+        "valor_total": 109.97,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1087,
+        "id_produto": "0013",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-05-12 07:51:18",
+        "valor_total": 1463.88,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1088,
+        "id_produto": "0014",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-26 19:21:34",
+        "valor_total": 1276.25,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1089,
+        "id_produto": "0022",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-05-16 18:15:31",
+        "valor_total": 1235.72,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1090,
+        "id_produto": "0032",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-05-27 11:34:55",
+        "valor_total": 292.35,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1091,
+        "id_produto": "0016",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-05-18 22:25:41",
+        "valor_total": 1158.72,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1092,
+        "id_produto": "0021",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-05-12 11:33:20",
+        "valor_total": 806.76,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1093,
+        "id_produto": "0015",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-05-28 00:33:19",
+        "valor_total": 735.93,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1094,
+        "id_produto": "0014",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-05-26 16:31:33",
+        "valor_total": 255.25,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1095,
+        "id_produto": "0020",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-08 06:44:06",
+        "valor_total": 2112.95,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1096,
+        "id_produto": "0018",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-05-13 00:18:34",
+        "valor_total": 188.9,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1097,
+        "id_produto": "0010",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-05-11 23:08:58",
+        "valor_total": 271.02,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1098,
+        "id_produto": "0004",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-05-22 21:00:17",
+        "valor_total": 561.64,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1099,
+        "id_produto": "0029",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-05-26 01:34:16",
+        "valor_total": 1116.4,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1100,
+        "id_produto": "0008",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-05-18 03:42:27",
+        "valor_total": 793.58,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1101,
+        "id_produto": "0014",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-05-09 18:02:03",
+        "valor_total": 510.5,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1102,
+        "id_produto": "0038",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-05-07 01:45:13",
+        "valor_total": 143.07,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1103,
+        "id_produto": "0025",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-05-24 15:42:06",
+        "valor_total": 224.32,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1104,
+        "id_produto": "0030",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-05-31 13:46:23",
+        "valor_total": 343.4,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1105,
+        "id_produto": "0007",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-15 21:30:32",
+        "valor_total": 818.62,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1106,
+        "id_produto": "0023",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-01 15:38:09",
+        "valor_total": 894.04,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1107,
+        "id_produto": "0035",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-20 01:10:21",
+        "valor_total": 502.11,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1108,
+        "id_produto": "0007",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-14 22:49:15",
+        "valor_total": 1637.24,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1109,
+        "id_produto": "0020",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-03 10:58:34",
+        "valor_total": 1690.36,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1110,
+        "id_produto": "0004",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-20 23:32:29",
+        "valor_total": 1123.28,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1111,
+        "id_produto": "0025",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-06-04 16:22:16",
+        "valor_total": 112.16,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1112,
+        "id_produto": "0004",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-27 09:03:26",
+        "valor_total": 1123.28,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1113,
+        "id_produto": "0024",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-01 05:20:04",
+        "valor_total": 329.91,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1114,
+        "id_produto": "0016",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-06-17 09:46:16",
+        "valor_total": 1448.4,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1115,
+        "id_produto": "0003",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-06-10 09:50:41",
+        "valor_total": 2039.6,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1116,
+        "id_produto": "0021",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-06-30 01:56:18",
+        "valor_total": 1344.6,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1117,
+        "id_produto": "0020",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-29 03:40:43",
+        "valor_total": 1267.77,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1118,
+        "id_produto": "0037",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-06-02 07:11:32",
+        "valor_total": 454.18,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1119,
+        "id_produto": "0028",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-28 01:28:05",
+        "valor_total": 442.08,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1120,
+        "id_produto": "0001",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-29 18:48:52",
+        "valor_total": 667.36,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1121,
+        "id_produto": "0003",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-06-07 09:11:12",
+        "valor_total": 407.92,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1122,
+        "id_produto": "0014",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-24 07:03:25",
+        "valor_total": 765.75,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1123,
+        "id_produto": "0032",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-13 16:41:26",
+        "valor_total": 1169.4,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1124,
+        "id_produto": "0025",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-06-08 14:06:52",
+        "valor_total": 560.8,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1125,
+        "id_produto": "0022",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-15 20:08:22",
+        "valor_total": 1235.72,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1126,
+        "id_produto": "0022",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-21 08:00:20",
+        "valor_total": 1235.72,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1127,
+        "id_produto": "0016",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-04 00:02:52",
+        "valor_total": 579.36,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1128,
+        "id_produto": "0008",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-10 13:43:17",
+        "valor_total": 1587.16,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1129,
+        "id_produto": "0013",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-07 22:28:16",
+        "valor_total": 731.94,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1130,
+        "id_produto": "0011",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-06-12 15:53:07",
+        "valor_total": 712.2,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1131,
+        "id_produto": "0017",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-21 20:39:18",
+        "valor_total": 413.64,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1132,
+        "id_produto": "0030",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-11 22:06:36",
+        "valor_total": 515.1,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1133,
+        "id_produto": "0022",
+        "quantidade_vendida": 5,
+        "data_hora_venda": "2025-06-26 17:27:26",
+        "valor_total": 1544.65,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1134,
+        "id_produto": "0011",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-05 15:52:56",
+        "valor_total": 569.76,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1135,
+        "id_produto": "0029",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-01 06:56:01",
+        "valor_total": 893.12,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1136,
+        "id_produto": "0008",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-16 01:54:34",
+        "valor_total": 1190.37,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1137,
+        "id_produto": "0037",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-16 06:12:37",
+        "valor_total": 1362.54,
+        "metodo_pagamento": "Cartão Crédito"
+    },
+    {
+        "id_transacao": 1138,
+        "id_produto": "0010",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-13 17:38:55",
+        "valor_total": 542.04,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1139,
+        "id_produto": "0011",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-12 23:29:38",
+        "valor_total": 427.32,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1140,
+        "id_produto": "0011",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-03 05:10:46",
+        "valor_total": 284.88,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1141,
+        "id_produto": "0031",
+        "quantidade_vendida": 4,
+        "data_hora_venda": "2025-06-07 16:30:25",
+        "valor_total": 678.6,
+        "metodo_pagamento": "Pix"
+    },
+    {
+        "id_transacao": 1142,
+        "id_produto": "0038",
+        "quantidade_vendida": 3,
+        "data_hora_venda": "2025-06-17 04:33:03",
+        "valor_total": 429.21,
+        "metodo_pagamento": "Cartão Débito"
+    },
+    {
+        "id_transacao": 1143,
+        "id_produto": "0039",
+        "quantidade_vendida": 1,
+        "data_hora_venda": "2025-06-29 12:28:59",
+        "valor_total": 376.35,
+        "metodo_pagamento": "Dinheiro"
+    },
+    {
+        "id_transacao": 1144,
+        "id_produto": "0011",
+        "quantidade_vendida": 2,
+        "data_hora_venda": "2025-06-10 00:32:01",
+        "valor_total": 284.88,
+        "metodo_pagamento": "Pix"
+    }
+]

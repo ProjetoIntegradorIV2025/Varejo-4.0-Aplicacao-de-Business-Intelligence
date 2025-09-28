@@ -1,0 +1,362 @@
+[
+    {
+        "id_produto": "0001",
+        "nome_produto": "Bota",
+        "marca_produto": "Freeway",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 47,
+        "preco_bruto": 254.72,
+        "preco_unitario": 333.68
+    },
+    {
+        "id_produto": "0002",
+        "nome_produto": "Sapato",
+        "marca_produto": "Ferracini",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 24,
+        "preco_bruto": 144.99,
+        "preco_unitario": 220.4
+    },
+    {
+        "id_produto": "0003",
+        "nome_produto": "Bota",
+        "marca_produto": "Milano",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 39,
+        "preco_bruto": 363.4,
+        "preco_unitario": 407.92
+    },
+    {
+        "id_produto": "0004",
+        "nome_produto": "Sapato",
+        "marca_produto": "Ferracini",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 4,
+        "preco_bruto": 213.31,
+        "preco_unitario": 280.82
+    },
+    {
+        "id_produto": "0005",
+        "nome_produto": "Sapatênis",
+        "marca_produto": "Democrata",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 11,
+        "preco_bruto": 189.47,
+        "preco_unitario": 252.19
+    },
+    {
+        "id_produto": "0006",
+        "nome_produto": "Bota",
+        "marca_produto": "Pegada",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 23,
+        "preco_bruto": 217.61,
+        "preco_unitario": 347.31
+    },
+    {
+        "id_produto": "0007",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Freeway",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 4,
+        "preco_bruto": 351.58,
+        "preco_unitario": 409.31
+    },
+    {
+        "id_produto": "0008",
+        "nome_produto": "Bota",
+        "marca_produto": "Ferracini",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 5,
+        "preco_bruto": 299.17,
+        "preco_unitario": 396.79
+    },
+    {
+        "id_produto": "0009",
+        "nome_produto": "Sapato",
+        "marca_produto": "Democrata",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 9,
+        "preco_bruto": 110.85,
+        "preco_unitario": 141.66
+    },
+    {
+        "id_produto": "0010",
+        "nome_produto": "Sapato",
+        "marca_produto": "Freeway",
+        "categoria": "Masculino",
+        "quantidade_em_estoque": 20,
+        "preco_bruto": 187.64,
+        "preco_unitario": 271.02
+    },
+    {
+        "id_produto": "0011",
+        "nome_produto": "Rasteirinha",
+        "marca_produto": "Via Marte",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 16,
+        "preco_bruto": 90.77,
+        "preco_unitario": 142.44
+    },
+    {
+        "id_produto": "0012",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Arezzov",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 47,
+        "preco_bruto": 263.65,
+        "preco_unitario": 365.45
+    },
+    {
+        "id_produto": "0013",
+        "nome_produto": "Rasteirinha",
+        "marca_produto": "Luiza Barcelos",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 21,
+        "preco_bruto": 238.2,
+        "preco_unitario": 365.97
+    },
+    {
+        "id_produto": "0014",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Luiza Barcelos",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 49,
+        "preco_bruto": 205.32,
+        "preco_unitario": 255.25
+    },
+    {
+        "id_produto": "0015",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Vizzano",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 50,
+        "preco_bruto": 159.63,
+        "preco_unitario": 245.31
+    },
+    {
+        "id_produto": "0016",
+        "nome_produto": "Rasteirinha",
+        "marca_produto": "Vizzano",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 25,
+        "preco_bruto": 194.72,
+        "preco_unitario": 289.68
+    },
+    {
+        "id_produto": "0017",
+        "nome_produto": "Rasteirinha",
+        "marca_produto": "Santa Lolla",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 23,
+        "preco_bruto": 131.46,
+        "preco_unitario": 206.82
+    },
+    {
+        "id_produto": "0018",
+        "nome_produto": "Sapatilha",
+        "marca_produto": "Arezzov",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 9,
+        "preco_bruto": 129.95,
+        "preco_unitario": 188.9
+    },
+    {
+        "id_produto": "0019",
+        "nome_produto": "Sapatilha",
+        "marca_produto": "Luiza Barcelos",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 36,
+        "preco_bruto": 278.07,
+        "preco_unitario": 405.83
+    },
+    {
+        "id_produto": "0020",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Arezzov",
+        "categoria": "Feminino",
+        "quantidade_em_estoque": 42,
+        "preco_bruto": 348.57,
+        "preco_unitario": 422.59
+    },
+    {
+        "id_produto": "0021",
+        "nome_produto": "Botinha",
+        "marca_produto": "Ortopé",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 36,
+        "preco_bruto": 162.03,
+        "preco_unitario": 268.92
+    },
+    {
+        "id_produto": "0022",
+        "nome_produto": "Sapatilha",
+        "marca_produto": "Pampili",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 36,
+        "preco_bruto": 264.95,
+        "preco_unitario": 308.93
+    },
+    {
+        "id_produto": "0023",
+        "nome_produto": "Botinha",
+        "marca_produto": "Bibi",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 21,
+        "preco_bruto": 395.46,
+        "preco_unitario": 447.02
+    },
+    {
+        "id_produto": "0024",
+        "nome_produto": "Tênis Esportivo",
+        "marca_produto": "Klin",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 12,
+        "preco_bruto": 79.54,
+        "preco_unitario": 109.97
+    },
+    {
+        "id_produto": "0025",
+        "nome_produto": "Botinha",
+        "marca_produto": "Pampili",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 46,
+        "preco_bruto": 71.25,
+        "preco_unitario": 112.16
+    },
+    {
+        "id_produto": "0026",
+        "nome_produto": "Tênis Esportivo",
+        "marca_produto": "Tip Toey Joey",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 15,
+        "preco_bruto": 216.87,
+        "preco_unitario": 326.55
+    },
+    {
+        "id_produto": "0027",
+        "nome_produto": "Sapatilha",
+        "marca_produto": "Tip Toey Joey",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 14,
+        "preco_bruto": 156.75,
+        "preco_unitario": 242.17
+    },
+    {
+        "id_produto": "0028",
+        "nome_produto": "Sapatilha",
+        "marca_produto": "Pampili",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 21,
+        "preco_bruto": 91.09,
+        "preco_unitario": 110.52
+    },
+    {
+        "id_produto": "0029",
+        "nome_produto": "Tênis Esportivo",
+        "marca_produto": "Bibi",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 25,
+        "preco_bruto": 156.94,
+        "preco_unitario": 223.28
+    },
+    {
+        "id_produto": "0030",
+        "nome_produto": "Tênis Esportivo",
+        "marca_produto": "Ortopé",
+        "categoria": "Infantil",
+        "quantidade_em_estoque": 16,
+        "preco_bruto": 133.55,
+        "preco_unitario": 171.7
+    },
+    {
+        "id_produto": "0031",
+        "nome_produto": "Tênis Esportivo",
+        "marca_produto": "Vans",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 32,
+        "preco_bruto": 138.26,
+        "preco_unitario": 169.65
+    },
+    {
+        "id_produto": "0032",
+        "nome_produto": "Mocassim",
+        "marca_produto": "Adidas",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 15,
+        "preco_bruto": 191.79,
+        "preco_unitario": 292.35
+    },
+    {
+        "id_produto": "0033",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Vans",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 40,
+        "preco_bruto": 199.76,
+        "preco_unitario": 258.92
+    },
+    {
+        "id_produto": "0034",
+        "nome_produto": "Chinelo",
+        "marca_produto": "Puma",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 21,
+        "preco_bruto": 191.12,
+        "preco_unitario": 263.0
+    },
+    {
+        "id_produto": "0035",
+        "nome_produto": "Mocassim",
+        "marca_produto": "Adidas",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 32,
+        "preco_bruto": 117.39,
+        "preco_unitario": 167.37
+    },
+    {
+        "id_produto": "0036",
+        "nome_produto": "Tênis Esportivo",
+        "marca_produto": "Puma",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 17,
+        "preco_bruto": 155.2,
+        "preco_unitario": 190.88
+    },
+    {
+        "id_produto": "0037",
+        "nome_produto": "Chinelo",
+        "marca_produto": "Nike",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 39,
+        "preco_bruto": 355.14,
+        "preco_unitario": 454.18
+    },
+    {
+        "id_produto": "0038",
+        "nome_produto": "Chinelo",
+        "marca_produto": "Adidas",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 50,
+        "preco_bruto": 114.38,
+        "preco_unitario": 143.07
+    },
+    {
+        "id_produto": "0039",
+        "nome_produto": "Chinelo",
+        "marca_produto": "Puma",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 25,
+        "preco_bruto": 257.52,
+        "preco_unitario": 376.35
+    },
+    {
+        "id_produto": "0040",
+        "nome_produto": "Tênis Casual",
+        "marca_produto": "Adidas",
+        "categoria": "Unisex",
+        "quantidade_em_estoque": 41,
+        "preco_bruto": 302.2,
+        "preco_unitario": 355.29
+    }
+]

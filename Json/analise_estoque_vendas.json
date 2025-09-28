@@ -1,0 +1,205 @@
+{
+    "analise_receita": {
+        "top_produtos_por_receita": [
+            {
+                "nome_produto": "Tênis Casual",
+                "marca_produto": "Arezzov",
+                "receita_total": 9296.98
+            },
+            {
+                "nome_produto": "Bota",
+                "marca_produto": "Ferracini",
+                "receita_total": 7539.01
+            },
+            {
+                "nome_produto": "Bota",
+                "marca_produto": "Milano",
+                "receita_total": 7342.56
+            },
+            {
+                "nome_produto": "Sapatilha",
+                "marca_produto": "Pampili",
+                "receita_total": 6178.6
+            },
+            {
+                "nome_produto": "Sapatilha",
+                "marca_produto": "Luiza Barcelos",
+                "receita_total": 5681.62
+            }
+        ],
+        "top_categorias_por_receita": [
+            {
+                "categoria": "Feminino",
+                "total_vendido": 141,
+                "receita_total": 39829.67
+            },
+            {
+                "categoria": "Masculino",
+                "total_vendido": 108,
+                "receita_total": 35877.3
+            },
+            {
+                "categoria": "Infantil",
+                "total_vendido": 115,
+                "receita_total": 26190.78
+            },
+            {
+                "categoria": "Unisex",
+                "total_vendido": 76,
+                "receita_total": 19577.18
+            }
+        ],
+        "top_marcas_por_receita": {
+            "Arezzov": 17131.98,
+            "Freeway": 12780.23,
+            "Luiza Barcelos": 11961.44,
+            "Ferracini": 11449.21,
+            "Adidas": 9240.51
+        },
+        "low_marcas_por_receita": {
+            "Klin": 1099.7,
+            "Santa Lolla": 1240.92,
+            "Pegada": 2083.86,
+            "Democrata": 2221.44,
+            "Via Marte": 2563.92
+        }
+    },
+    "relacao_estoque_vendas": {
+        "produtos_alta_rotatividade": [
+            {
+                "nome_produto": "Bota",
+                "marca_produto": "Ferracini",
+                "total_vendido": 19,
+                "quantidade_em_estoque": 5,
+                "taxa_rotatividade": 3.8
+            },
+            {
+                "nome_produto": "Sapatilha",
+                "marca_produto": "Arezzov",
+                "total_vendido": 26,
+                "quantidade_em_estoque": 9,
+                "taxa_rotatividade": 2.89
+            },
+            {
+                "nome_produto": "Tênis Casual",
+                "marca_produto": "Freeway",
+                "total_vendido": 11,
+                "quantidade_em_estoque": 4,
+                "taxa_rotatividade": 2.75
+            },
+            {
+                "nome_produto": "Sapato",
+                "marca_produto": "Ferracini",
+                "total_vendido": 10,
+                "quantidade_em_estoque": 4,
+                "taxa_rotatividade": 2.5
+            },
+            {
+                "nome_produto": "Rasteirinha",
+                "marca_produto": "Via Marte",
+                "total_vendido": 18,
+                "quantidade_em_estoque": 16,
+                "taxa_rotatividade": 1.12
+            }
+        ],
+        "produtos_baixa_rotatividade": [
+            {
+                "nome_produto": "Mocassim",
+                "marca_produto": "Adidas",
+                "quantidade_em_estoque": 32,
+                "total_vendido": 3,
+                "taxa_rotatividade": 0.09
+            },
+            {
+                "nome_produto": "Tênis Casual",
+                "marca_produto": "Vans",
+                "quantidade_em_estoque": 40,
+                "total_vendido": 4,
+                "taxa_rotatividade": 0.1
+            },
+            {
+                "nome_produto": "Tênis Esportivo",
+                "marca_produto": "Puma",
+                "quantidade_em_estoque": 17,
+                "total_vendido": 2,
+                "taxa_rotatividade": 0.12
+            },
+            {
+                "nome_produto": "Tênis Esportivo",
+                "marca_produto": "Tip Toey Joey",
+                "quantidade_em_estoque": 15,
+                "total_vendido": 2,
+                "taxa_rotatividade": 0.13
+            },
+            {
+                "nome_produto": "Tênis Casual",
+                "marca_produto": "Vizzano",
+                "quantidade_em_estoque": 50,
+                "total_vendido": 7,
+                "taxa_rotatividade": 0.14
+            }
+        ]
+    },
+    "analise_portfolio": {
+        "resumo_abc": {
+            "A": {
+                "numero_produtos": 21,
+                "receita_total": 95343.83,
+                "id_produtos": [
+                    20,
+                    8,
+                    3,
+                    22,
+                    19,
+                    16,
+                    18,
+                    32,
+                    10,
+                    21,
+                    7,
+                    14,
+                    1,
+                    23,
+                    29,
+                    12,
+                    27,
+                    31,
+                    4,
+                    37,
+                    11
+                ]
+            },
+            "B": {
+                "numero_produtos": 10,
+                "receita_total": 19043.85,
+                "id_produtos": [
+                    40,
+                    30,
+                    39,
+                    13,
+                    6,
+                    15,
+                    38,
+                    25,
+                    5,
+                    17
+                ]
+            },
+            "C": {
+                "numero_produtos": 9,
+                "receita_total": 7087.25,
+                "id_produtos": [
+                    2,
+                    24,
+                    34,
+                    33,
+                    9,
+                    26,
+                    28,
+                    35,
+                    36
+                ]
+            }
+        }
+    }
+}
