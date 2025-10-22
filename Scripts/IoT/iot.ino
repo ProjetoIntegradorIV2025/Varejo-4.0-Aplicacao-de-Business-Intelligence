@@ -1,199 +1,162 @@
 // ==============================================================================
 // 1. INCLUSÕES DE BIBLIOTECAS E VARIÁVEIS DE CONFIGURAÇÃO
 // ==============================================================================
-#include <WiFi.h>
-#include <HTTPClient.h>
-#include <ArduinoJson.h> 
-#include "esp32-hal-ledc.h" 
+#include <ESP8266WiFi.h>
 
 // Configurações de Rede Wi-Fi
-const char* ssid = "SEU_WIFI_SSID";
-const char* password = "SUA_SENHA_WIFI";
+const char* ssid = "REDE";         // **MUDE PARA O NOME DA SUA REDE**
+const char* password = "SENHA";  // **MUDE PARA A SENHA DA SUA REDE**
 
-// Configurações da API de Destino
-const char* serverApiUrl = "http://SEU_IP_DO_SERVIDOR/api/sensor_data"; // URL da sua API
+// Pinos dos LEDs e do Sensor
+const int LED_VERMELHO = 16;     // Pino para o LED Vermelho (Ex: GPIO 15)
+const int LED_VERDE = 5;         // Pino para o LED Verde (Ex: GPIO 2)
+const int FIM_DE_CURSO_PIN = 4;  // Pino para a chave Fim de Curso (Ex: GPIO 4)
 
-// Configurações dos Pinos (Ajustados conforme a nova necessidade)
-const int touchPin = 4; // **GPIO 4** (D4) para o TTP223
-const int ledRPin = 15; // **GPIO 15** (D15) - LED Vermelho
-const int ledGPin = 2;  // **GPIO 2** (D2) - LED Verde (Conforme solicitado)
-const int ledBPin = 5;  // **GPIO 5** (D5) - LED Azul (Conforme solicitado)
+// Criação do objeto servidor (usando a porta 80 - HTTP padrão)
+WiFiServer server(80);  //Porta 80
 
-// Canais PWM para o ESP32 (0 a 15)
-const int ledRChannel = 0;
-const int ledGChannel = 1;
-const int ledBChannel = 2;
-const int freq = 5000;      // Frequência do PWM
-const int resolution = 8;   // Resolução (8 bits = 0 a 255)
+// Variáveis de tempo para monitorar o tempo sem pressão
+unsigned long lastPressTime = 0;
+unsigned long logInterval = 1000;  // Intervalo de 1 segundo (1000ms) para logar o tempo
+unsigned long lastLogTime = 0;
 
-// Variáveis de Lógica do Sensor e Tempo
-unsigned long lastTouchTime = 0;    // Último momento (em ms) que o sensor foi tocado.
-const long batchInterval = 300000;  // Intervalo de envio dos dados em **milisegundos** (5 minutos = 300.000 ms)
-unsigned long lastSentTime = 0;     // Último momento que o dado foi enviado.
-int sensorId = 4001;                // ID fixo para este sensor/produto.
+// Variável para evitar logs repetidos (debounce de software)
+int lastChaveState = HIGH;
 
 // ==============================================================================
-// 2. FUNÇÕES AUXILIARES
-// ==============================================================================
-
-/**
- * @brief Controla as cores do LED RGB usando PWM (LED Comum de 4 pinos).
- * @param r Valor para Vermelho (0-255)
- * @param g Valor para Verde (0-255)
- * @param b Valor para Azul (0-255)
- */
-void setLedColor(int r, int g, int b) {
-    // Para LED de Ânodo Comum (Comum ligado ao VCC): 0 = LIGADO, 255 = DESLIGADO
-    // Para LED de Cátodo Comum (Comum ligado ao GND): 255 = LIGADO, 0 = DESLIGADO
-    
-    // Assumindo LED de Cátodo Comum para o código ficar mais intuitivo (255=brilho máximo)
-    // Se for ânodo comum, inverta o 255 e o 0.
-    ledcWrite(ledRChannel, r);
-    ledcWrite(ledGChannel, g);
-    ledcWrite(ledBChannel, b);
-}
-
-
-/**
- * @brief Tenta fazer a conexão Wi-Fi.
- */
-void setupWifi() {
-    // ... (mesma função de conexão Wi-Fi do script anterior)
-    Serial.print("Conectando-se a ");
-    Serial.println(ssid);
-    WiFi.begin(ssid, password);
-
-    int maxAttempts = 30;
-    while (WiFi.status() != WL_CONNECTED && maxAttempts-- > 0) {
-        delay(500);
-        Serial.print(".");
-    }
-
-    if (WiFi.status() == WL_CONNECTED) {
-        Serial.println("\nWi-Fi conectado!");
-        Serial.print("Endereço IP: ");
-        Serial.println(WiFi.localIP());
-    } else {
-        Serial.println("\nFalha na conexão Wi-Fi. Certifique-se de que as credenciais estão corretas.");
-    }
-}
-
-/**
- * @brief Envia os dados do sensor via HTTP POST para a API.
- * @param secondsWithoutTouch Tempo em segundos sem toque desde o último envio.
- */
-void sendData(long secondsWithoutTouch) {
-    // ... (mesma função de envio de dados do script anterior)
-    if (WiFi.status() != WL_CONNECTED) {
-        setupWifi(); 
-        if (WiFi.status() != WL_CONNECTED) {
-            Serial.println("Erro: Não há conexão Wi-Fi para enviar dados.");
-            return;
-        }
-    }
-
-    HTTPClient http;
-    http.begin(serverApiUrl);
-    http.addHeader("Content-Type", "application/json");
-
-    StaticJsonDocument<200> doc;
-    doc["id_sensor"] = sensorId;
-    doc["tempo_sem_toque_segundos"] = secondsWithoutTouch;
-    doc["data_hora_envio"] = String(time(nullptr)); 
-
-    String jsonPayload;
-    serializeJson(doc, jsonPayload);
-
-    Serial.print("Enviando JSON: ");
-    Serial.println(jsonPayload);
-
-    int httpResponseCode = http.POST(jsonPayload);
-
-    if (httpResponseCode > 0) {
-        Serial.printf("[HTTP] Código de resposta: %d\n", httpResponseCode);
-        String response = http.getString();
-        Serial.println(response);
-    } else {
-        Serial.printf("[HTTP] Falha no envio! Código: %d - Erro: %s\n", httpResponseCode, http.errorToString(httpResponseCode).c_str());
-    }
-
-    http.end();
-}
-
-// ==============================================================================
-// 3. SETUP E LOOP PRINCIPAL
+// 2. FUNÇÃO SETUP
 // ==============================================================================
 
 void setup() {
-    Serial.begin(115200);
+  Serial.begin(115200);
 
-    // Configuração do PWM para o LED RGB
-    // 1. Configurar o timer (frequência e resolução)
-    ledcSetup(ledRChannel, freq, resolution);
-    ledcSetup(ledGChannel, freq, resolution);
-    ledcSetup(ledBChannel, freq, resolution);
+  // Configuração dos pinos dos LEDs como SAÍDA
+  pinMode(LED_VERMELHO, OUTPUT);
+  pinMode(LED_VERDE, OUTPUT);
 
-    // 2. Anexar o pino ao canal
-    ledcAttachPin(ledRPin, ledRChannel);
-    ledcAttachPin(ledGPin, ledGChannel);
-    ledcAttachPin(ledBPin, ledBChannel);
+  // Configuração do pino da chave Fim de Curso como ENTRADA com PULLUP interno
+  pinMode(FIM_DE_CURSO_PIN, INPUT_PULLUP);
 
-    // Configuração do sensor TTP223 (como entrada digital)
-    pinMode(touchPin, INPUT);
+  // O contador só deve começar a contar APÓS o setup.
+  lastPressTime = millis();
+  lastLogTime = millis();
+
+  // --- 1. LÓGICA DE DEFINIÇÃO DO ESTADO INICIAL DOS LEDS ---
+  // Verifica o estado da chave no momento do boot e define o LED de acordo.
+  int estadoInicialChave = digitalRead(FIM_DE_CURSO_PIN);
+  
+  if (estadoInicialChave == LOW) {
+    // Chave está pressionada (LOW) -> LED VERDE
+    digitalWrite(LED_VERDE, HIGH);
+    digitalWrite(LED_VERMELHO, LOW);
+    Serial.println("Estado inicial: Chave Pressionada -> LED Verde Ligado.");
     
-    // Inicialização: Acende o LED Azul (0, 0, 255) para indicar status de inicialização
-    setLedColor(0, 0, 255); 
-
-    // Conecta ao Wi-Fi e sincroniza o tempo
-    setupWifi();
-    configTime(-3 * 3600, 0, "pool.ntp.org", "time.nist.gov");
-    Serial.println("Tempo sincronizado.");
+    // O lastChaveState precisa refletir o estado real
+    lastChaveState = LOW; 
     
-    // Define o tempo inicial de última interação e envio
-    lastTouchTime = millis();
-    lastSentTime = millis();
+  } else {
+    // Chave está solta (HIGH) -> LED VERMELHO
+    digitalWrite(LED_VERMELHO, HIGH);
+    digitalWrite(LED_VERDE, LOW);
+    Serial.println("Estado inicial: Chave Solta -> LED Vermelho Ligado.");
+    
+    // O lastChaveState precisa refletir o estado real e o contador de tempo começa.
+    lastChaveState = HIGH;
+  }
+
+  // --- LÓGICA DE CONEXÃO WI-FI ---
+  Serial.println();
+  Serial.println();
+  Serial.print("Connecting to ");  //Mensagem apresentada no monitor serial
+  Serial.println(ssid);            //Apresenta o nome da rede no monitor serial
+
+  // Inicia a ligação na rede
+  WiFi.begin(ssid, password);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");  //Enquanto a ligação não for feita com sucesso é apresentada uma sucessão de “.” no monitor serial
+  }
+
+  Serial.println("");
+  Serial.println("WiFi connected");  //Se a ligação é feita com sucesso é apresentada esta mensagem no monitor serial
+
+  // --- INICIALIZAÇÃO DO SERVIDOR ---
+  server.begin();                       //Comunicação com o servidor
+  Serial.println("Servidor iniciado");  //É apresentado no monitor serial que o servidor foi iniciado
+
+  // Impressão do endereço IP
+  Serial.print("Use o seguinte URL para a comunicação: ");
+  Serial.print("http://");
+  Serial.print(WiFi.localIP());
+  Serial.println("/");
 }
 
+// ==============================================================================
+// 3. FUNÇÃO LOOP PRINCIPAL
+// ==============================================================================
+
 void loop() {
-    // 1. LEITURA DO SENSOR E CONTROLE DO LED
-    int touchValue = digitalRead(touchPin);
+  // 1. Leitura do estado da chave fim de curso
+  int estadoChave = digitalRead(FIM_DE_CURSO_PIN);
 
-    if (touchValue == LOW) { // O TTP223 é ativo BAIXO (LOW) quando tocado/pressionado
-        
-        // A. Sensor Ativado (Tocando/Pressionado)
-        setLedColor(0, 255, 0); // **VERDE** (R=0, G=255, B=0)
-        lastTouchTime = millis(); // Reseta o contador de tempo sem toque
+  // 2. Lógica de Transição e Contador
 
-    } else {
-        
-        // B. Sensor Desativado (Livre/Sem Toque)
-        setLedColor(255, 0, 0); // **VERMELHO** (R=255, G=0, B=0)
+  // Detecta o momento exato em que a chave foi PRESSIONADA (HIGH -> LOW)
+  if (estadoChave == LOW && lastChaveState == HIGH) {
 
-    }
+    // ZERA O CONTADOR APENAS NA TRANSIÇÃO DE PRESSIONAMENTO
+    unsigned long totalTime = millis() - lastPressTime;
 
-    // 2. LÓGICA DE ENVIO EM LOTE (BATCHING)
-    if (millis() - lastSentTime >= batchInterval) {
-        
-        // O cálculo do tempo sem toque é mantido, garantindo a lógica de mensuração
-        unsigned long timeSinceLastTouch = millis() - lastTouchTime;
-        
-        long timeWithoutTouch_ms = (timeSinceLastTouch >= batchInterval) 
-                                 ? batchInterval 
-                                 : batchInterval - (lastTouchTime - (lastSentTime));
-                                 
-        long secondsWithoutTouch = timeWithoutTouch_ms / 1000;
-        
-        Serial.print("\n--- INÍCIO DO ENVIO DE LOTE ---");
-        Serial.printf("\nTempo sem toque no último ciclo (s): %ld", secondsWithoutTouch);
-        
-        // Envia os dados
-        sendData(secondsWithoutTouch);
-        
-        // Reseta o temporizador de envio
-        lastSentTime = millis();
-        
-        Serial.println("\n--- FIM DO ENVIO DE LOTE ---\n");
-    }
+    Serial.println("----------------------------------------");
+    Serial.print("CHAVE PRESSIONADA! Tempo sem pressao antes: ");
+    Serial.print(totalTime / 1000);  // Tempo total que ficou no Vermelho
+    Serial.println(" segundos.");
 
-    delay(50); // Pequeno atraso para estabilidade
+    // LEDs: Verde ACESO, Vermelho APAGADO
+    digitalWrite(LED_VERDE, HIGH);
+    digitalWrite(LED_VERMELHO, LOW);
+
+    Serial.println("Contagem parada.");
+    Serial.println("----------------------------------------");
+
+    // O CONTADOR lastPressTime *NÃO* é resetado aqui.
+    // Ele será resetado apenas na soltura para marcar o início da nova contagem.
+
+  }
+  // Detecta o momento exato em que a chave foi SOLTA (LOW -> HIGH)
+  else if (estadoChave == HIGH && lastChaveState == LOW) {
+
+    // RESET DO CONTADOR: Marca o novo início da contagem (tempo sem pressão)
+    lastPressTime = millis();
+    lastLogTime = millis();
+
+    // LEDs: Vermelho ACESO, Verde APAGADO
+    digitalWrite(LED_VERMELHO, HIGH);
+    digitalWrite(LED_VERDE, LOW);
+
+    Serial.println("----------------------------------------");
+    Serial.println("CHAVE SOLTA! Contador RESETADO e INICIADO.");
+    Serial.println("Tempo comecará a contar a partir de 0s.");
+    Serial.println("----------------------------------------");
+  }
+
+  // 3. Lógica de Log do Tempo (Chave Solta e Passiva)
+  // Loga o tempo somente quando a chave NÃO ESTÁ pressionada e o intervalo passou.
+  if (estadoChave == HIGH && (millis() - lastLogTime >= logInterval)) {
+
+    unsigned long timeSinceLastPress = millis() - lastPressTime;
+
+    Serial.print("Tempo sem pressao: ");
+    Serial.print(timeSinceLastPress / 1000);  // Exibe em segundos
+    Serial.println(" segundos.");
+
+    lastLogTime = millis();  // Atualiza o último tempo de log
+  }
+
+  // 4. Atualiza o estado da chave para a próxima iteração
+  lastChaveState = estadoChave;
+
+  // Pequeno atraso para evitar leituras excessivas e instabilidade
+  delay(50);
 }

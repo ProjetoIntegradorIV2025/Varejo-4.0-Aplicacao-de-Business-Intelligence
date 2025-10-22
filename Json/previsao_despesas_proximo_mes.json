@@ -1,0 +1,11 @@
+{
+    "mes_previsao": "2025-07",
+    "despesa_prevista_geral": 1771.47,
+    "detalhe_por_conta": {
+        "Agua": 117.04,
+        "Aluguel": 1116.15,
+        "Energia": 178.76,
+        "Internet": 106.02,
+        "Manutencao": 253.5
+    }
+}

@@ -40,7 +40,7 @@ PROJETO_INTEGRADOR_IV/
     │   ├── .env 
     │   ├── import_analise.py 
     │   ├── import_dados.py 
-    |   └── import_ml.py
+    │   └── import_ml.py
     ├── IoT/
     │   ├── .env 
     │   ├── api_web.py

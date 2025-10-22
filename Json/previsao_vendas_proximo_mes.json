@@ -1,0 +1,56 @@
+{
+    "mes_previsao": "2025-07",
+    "vendas_previstas_total": 29919.07,
+    "quantidade_sapatos_prevista_total": 109.0,
+    "detalhes_de_distribuicao": {
+        "previsao_por_categoria": [
+            {
+                "categoria": "Feminino",
+                "faturamento_previsto": 9809.98,
+                "quantidade_prevista": 34.0
+            },
+            {
+                "categoria": "Infantil",
+                "faturamento_previsto": 6450.74,
+                "quantidade_prevista": 28.0
+            },
+            {
+                "categoria": "Masculino",
+                "faturamento_previsto": 8836.52,
+                "quantidade_prevista": 29.0
+            },
+            {
+                "categoria": "Unisex",
+                "faturamento_previsto": 4821.83,
+                "quantidade_prevista": 18.0
+            }
+        ],
+        "top_5_marcas_faturamento_previsto": [
+            {
+                "marca": "Arezzov",
+                "percentual_historico": 14.1,
+                "faturamento_previsto": 4219.58
+            },
+            {
+                "marca": "Freeway",
+                "percentual_historico": 10.52,
+                "faturamento_previsto": 3147.75
+            },
+            {
+                "marca": "Luiza Barcelos",
+                "percentual_historico": 9.85,
+                "faturamento_previsto": 2946.08
+            },
+            {
+                "marca": "Ferracini",
+                "percentual_historico": 9.43,
+                "faturamento_previsto": 2819.92
+            },
+            {
+                "marca": "Adidas",
+                "percentual_historico": 7.61,
+                "faturamento_previsto": 2275.92
+            }
+        ]
+    }
+}
